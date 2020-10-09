@@ -4,4 +4,10 @@
 
 **set_root_prefix(string)**: prefix to install packages
 
-**set_channels(vector)**: add new channels to fetch packages, default are `default` and `conda-forge`.
+**set_channels(vector)**: add new channels to fetch packages, default are `default` and `conda-forge`
+
+**print_context()**: print state of variables
+
+**list()**: list installed packages
+
+**install(vector)**: install package

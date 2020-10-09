@@ -1,5 +1,5 @@
 Welcome to the rhumba wiki!
 
-## API
+## [API](https://github.com/mamba-org/rhumba/wiki/API/)
 
-## Environment variables
+## [Environment variables](https://github.com/mamba-org/rhumba/wiki/Environment_variables/)
